@@ -7,7 +7,7 @@ Welcome to the show8 wiki!
 
 最新地址1： http://1111935.com
 
-永久地址：https://show8.vip
+永久地址：http://show8.vip
 
 邮箱找回：如果以上地址均不可用，请发邮件到 show8@t2232.com 索取最新地址。
 
